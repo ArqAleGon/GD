@@ -1,3 +1,4 @@
+import {installTAR} from './tar-layer.js?v=20261130-tar1';
 import {modelLoading,cancelModelLoads} from './model-loading.js?v=20261009-clock-r2';
 import {DEFAULT_FLOW,flowConfig,stationFlowAt,clockLabel} from './station-flow.js?v=20261006-station-menus-r2';
 import {stationMenu,stationSimulationContents,refreshStationFlowUi} from './station-management-ui.js?v=20261006-station-menus-r4';
@@ -625,6 +626,8 @@ $('#locateCCTV').onclick=()=>{const pose=stationControls?stationControls.cameraP
 function renderCCTV(){if(!cctvRenderer||!$('#modal').open||performance.now()-cctvFrame<80)return;cctvFrame=performance.now();if(stationControls){cctvRenderer.render(scene,cctvCamera);return;}const visible=roof.visible,upperVisible=levelUpper.visible,y=levelUpper.position.y;roof.visible=true;levelUpper.visible=true;levelUpper.position.y=6;cctvRenderer.render(scene,cctvCamera);roof.visible=visible;levelUpper.visible=upperVisible;levelUpper.position.y=y;}
 $('#modal').addEventListener('close',()=>{$('#modal').classList.remove('cctv');cctvControls?.dispose();cctvControls=null;if(cctvRenderer){cctvRenderer.dispose();cctvRenderer.forceContextLoss();cctvRenderer=null;cctvCamera=null;}});
 const urbanLoad=loadUrbanMap().then(assets=>{urbanAssets=assets;}).catch(()=>{urbanAssets=null;});
+installTAR({scene,getView:()=>state.view,setView,fit:box=>fitBodyBounds(box,new THREE.Vector3(.1,.85,.72),0,1.3,true)});
 await loadMetroTrainModel();
 const initialParams=new URLSearchParams(location.search),initialStation=initialParams.get('station');if(trackedStationCodes.includes(initialStation))activeStation={line:0,code:initialStation,name:trackedStationName(initialStation)};const initialView=initialParams.get('view');setView(initialView==='urban'||viewDefs.some(group=>group[2].includes(initialView))?initialView:(trackedStationCodes.includes(initialStation)?'station':'network'));uiTranslate();frame();$('#loader').style.opacity='0';setTimeout(()=>$('#loader').remove(),550);
+
 

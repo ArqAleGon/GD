@@ -1,0 +1,385 @@
+{
+  "source": "11_Planos-TAR.zip",
+  "files": 850,
+  "operators": {
+    "EAAB": 1,
+    "ENEL": 726,
+    "ETB": 3,
+    "TELEFONICA": 27,
+    "VANTI": 92,
+    "Otros": 1
+  },
+  "layers": [
+    {
+      "operator": "EAAB",
+      "name": "EAB_03_CanalTintal_II",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 58,
+      "loaded": 58,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ACU_DIS_EAB7A_INT7A",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 68,
+      "loaded": 68,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ACU_DIS_EAB6A_INT6A",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 8,
+      "loaded": 8,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ACU_DIS_EAB5A_INT5A_",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 8,
+      "loaded": 8,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ACU_DIS_EAB4A_INT4A_",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 12,
+      "loaded": 12,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ACU_DIS_EAB2A_INT2A_",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "T28P_EAB_10_C_PastranaAjs11_21",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 26,
+      "loaded": 26,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR3_ACU_RMT_EAB15",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "AJ5_6_int_B2_5_B2_9_ACU",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "AJ4_int_B3_5_ALC",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "AJ3_int_B2_17_ALC",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 32,
+      "loaded": 32,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "AJ1_int_B1_25_B1_26_EAB19_ALC",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 22,
+      "loaded": 22,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR4_ALC_EAB18",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR3_ACU_EAB08_09",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "EAB01_COLECTOR_BRITALIA",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ALC_PLU_EAB12_32P",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 456,
+      "loaded": 456,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ALC_PLU_EAB11_30P",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 269,
+      "loaded": 269,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ALC_PLU_EAB10_29P",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 593,
+      "loaded": 593,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR4_ALC_EAB23_B1_30",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 59,
+      "loaded": 59,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR4_ALC_EAB20_B1_29",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 280,
+      "loaded": 280,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR4_ALC_EAB23_B1_28",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 65,
+      "loaded": 65,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR4_ACU_EAB22",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 46,
+      "loaded": 46,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "IDU_ALC_SAN_CTO_1345_2017",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "IDU_ALC_PLU_CTO_1345_2017",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 28,
+      "loaded": 28,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "TAR_ALC_EAB16",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 31,
+      "loaded": 31,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "TAR_ALC_EAB17",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 52,
+      "loaded": 52,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "TAR_ALC_EAB27",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 19,
+      "loaded": 19,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR7_ACU_TIM_EAB14_2022",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 28,
+      "loaded": 28,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "EAB_03_CANALTINTAL_02_2022",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 131,
+      "loaded": 131,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "EAAB",
+      "name": "ACU_DIS_INT2A_EAB2A_2022",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 93,
+      "loaded": 93,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR7_ACU_CSB_EAB13_F2_2023",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 34,
+      "loaded": 34,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "EAAB",
+      "name": "GR7_ACU_CSB_EAB13_F1_2023",
+      "source": "TAR-METRO PLMB.gdb",
+      "crs": "PROJCS[\"MAGNA_Ciudad_Bogota\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.68048611111111],PARAMETER[\"central_meridian\",-74.1465916666667],PARAMETER[\"scale_factor\",1.00039980326544],PARAMETER[\"false_easting\",92334.879],PARAMETER[\"false_northing\",109320.965],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"ESRI\",\"102233\"]]",
+      "sourceCount": 135,
+      "loaded": 135,
+      "geometry": "MultiLineString Z"
+    },
+    {
+      "operator": "ETB",
+      "name": "Camaras_ETB",
+      "source": "RC_Metro_Total.gdb",
+      "crs": "EPSG:3116",
+      "sourceCount": 871,
+      "loaded": 871,
+      "geometry": "Point"
+    },
+    {
+      "operator": "ETB",
+      "name": "Canalizacion_ETB",
+      "source": "RC_Metro_Total.gdb",
+      "crs": "EPSG:3116",
+      "sourceCount": 854,
+      "loaded": 854,
+      "geometry": "MultiLineString"
+    },
+    {
+      "operator": "ETB",
+      "name": "Detalle_Canalizacion",
+      "source": "RC_Metro_Total.gdb",
+      "crs": "EPSG:3116",
+      "sourceCount": 2290,
+      "loaded": 2290,
+      "geometry": "MultiLineString"
+    }
+  ],
+  "rejected": [],
+  "features": 6586,
+  "pending": [
+    "ENEL: planos DWG/PDF e IFC pendientes de extraccion y validacion de coordenadas",
+    "VANTI: planos DWG/PDF pendientes de extraccion y validacion de coordenadas",
+    "TELEFONICA: planos DWG/PDF pendientes de extraccion y validacion de coordenadas"
+  ],
+  "display": "Proyeccion en planta; no representa profundidad ni estado de obra. Se conservan las capas fuente sin deduplicar versiones.",
+  "displayToleranceMetres": 0.03,
+  "formats": {
+    ".7z": 1,
+    ".dwg": 92,
+    ".pdf": 195,
+    ".bak": 21,
+    ".log": 20,
+    ".dwl": 1,
+    ".dwl2": 1,
+    ".rvt": 2,
+    ".nwd": 1,
+    ".urs": 16,
+    ".cid": 48,
+    ".icd": 30,
+    ".auto": 5,
+    ".rar": 9,
+    ".pcmp": 1,
+    ".xlsx": 5,
+    ".zip": 32,
+    ".ico": 1,
+    "(sin extension)": 164,
+    ".dll": 78,
+    ".exe": 18,
+    ".properties": 6,
+    ".access": 1,
+    ".template": 1,
+    ".policy": 7,
+    ".txt": 6,
+    ".security": 1,
+    ".md": 32,
+    ".jfc": 2,
+    ".certs": 1,
+    ".dat": 2,
+    ".bfc": 1,
+    ".src": 1,
+    ".lib": 2,
+    ".jar": 41,
+    ".cfg": 1,
+    ".ja": 1,
+    ".ifc": 1,
+    ".bmp": 1,
+    ".bpw": 1
+  },
+  "cadAudit": {
+    "read": 92,
+    "errors": 0,
+    "status": "Ubicacion pendiente de validacion del sistema de referencia y seleccion de capas de red; no se han dibujado planos CAD completos como trazados."
+  }
+}
