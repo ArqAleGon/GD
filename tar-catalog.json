@@ -324,16 +324,888 @@
       "sourceCount": 2290,
       "loaded": 2290,
       "geometry": "MultiLineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-00 · PLANTA GENERAL-AS BUILT CRUCE 0 · Conductor ACSR 605",
+      "source": "11_Planos-TAR/ENEL/COD-00/PLANTA GENERAL-AS BUILT CRUCE 0.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 10,
+      "loaded": 10,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-00 · PLANTA GENERAL-AS BUILT CRUCE 0 · Cable de Guarda SHRIKE",
+      "source": "11_Planos-TAR/ENEL/COD-00/PLANTA GENERAL-AS BUILT CRUCE 0.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-00 · PLANTA GENERAL-AS BUILT CRUCE 0 · Cable de Guarda OPGW",
+      "source": "11_Planos-TAR/ENEL/COD-00/PLANTA GENERAL-AS BUILT CRUCE 0.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 6,
+      "loaded": 6,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-01 · 3571-E000-01-CV-DW-003-Z · TUBERIA ELEC",
+      "source": "11_Planos-TAR/ENEL/COD-01/Civil/Subterráneo/3571-E000-01-CV-DW-003-Z.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 13,
+      "loaded": 13,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-01 · 3571-E000-01-EL-DW-002-Z · Alignment and PI Symbols Plan",
+      "source": "11_Planos-TAR/ENEL/COD-01/Electromecánico/Aéreo/3571-E000-01-EL-DW-002-Z.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 76,
+      "loaded": 76,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-01 · 3571-E000-01-EL-DW-007-Z · TUBERIA ELEC",
+      "source": "11_Planos-TAR/ENEL/COD-01/Electromecánico/Subterráneo/3571-E000-01-EL-DW-007-Z.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 13,
+      "loaded": 13,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-01 · 3571-E000-01-EL-DW-007-Z · CIV-DUCTO PROYECTADO",
+      "source": "11_Planos-TAR/ENEL/COD-01/Electromecánico/Subterráneo/3571-E000-01-EL-DW-007-Z.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 7,
+      "loaded": 7,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-01 · 3571-E000-01-EL-DW-001-Z · Alignment and PI Symbols Plan",
+      "source": "11_Planos-TAR/ENEL/COD-01/General/3571-E000-01-EL-DW-001-Z.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 49,
+      "loaded": 49,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CABLE COMUNICACIONES ADSS 24 FIBRAS",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CABLE DE GUARDA OPGW 12 FIBRAS",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CABLE DE GUARDA SHRIKE",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CABLE DE GUARDA OPGW 24 FIBRAS",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 13,
+      "loaded": 13,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CIRCUITO LA PAZ - VERAGUAS A 115 kV",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 15,
+      "loaded": 15,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CIRCUITO LA PAZ-NUEVA ESPERANZA A 57.5 kV",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 18,
+      "loaded": 18,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV · CIRCUITO TUNAL-VERAGUAS A 115 kV",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 27,
+      "loaded": 27,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-02 · PLANTA GENERAL-AS BUILT CRUCE 2 - 57,5 kV · Guarda Convencional",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 57,5 kV.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 7,
+      "loaded": 7,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-05 · CRUCE 5 · 10CONDUCTOR",
+      "source": "11_Planos-TAR/ENEL/COD-05/CRUCE 5.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 19,
+      "loaded": 19,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-05 · CRUCE 5 · 11CABLE GUARDA",
+      "source": "11_Planos-TAR/ENEL/COD-05/CRUCE 5.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-05 · plano topografico catenarias cruce 3.dwg 2007 · 2conductores",
+      "source": "11_Planos-TAR/ENEL/COD-05/plano topografico catenarias cruce 3.dwg 2007.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 16,
+      "loaded": 16,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "ENEL",
+      "name": "COD-05 · plano topografico catenarias cruce 3.dwg 2007 · 3 cable guarda",
+      "source": "11_Planos-TAR/ENEL/COD-05/plano topografico catenarias cruce 3.dwg 2007.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-16 PLANO DE OBRA CIVIL_AS-BUILT · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 16 Aprobado por interventoria/TEL-16 PLANO DE OBRA CIVIL_AS-BUILT.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-17 PLANO DE OBRA CIVIL_AS Revisado · DUCTERIA NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 17_Aprobado por interventoria/TEL-17 PLANO DE OBRA CIVIL_AS Revisado.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 80,
+      "loaded": 80,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-17 PLANO DE OBRA CIVIL_AS Revisado · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 17_Aprobado por interventoria/TEL-17 PLANO DE OBRA CIVIL_AS Revisado.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 11,
+      "loaded": 11,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-23 PLANO DE OBRA CIVIL_revisado · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 23-Aprobado por interventoria/TEL-23 PLANO DE OBRA CIVIL_revisado.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 53,
+      "loaded": 53,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-23 PLANO DE OBRA CIVIL_revisado · MOVISTAR TRAMOS",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 23-Aprobado por interventoria/TEL-23 PLANO DE OBRA CIVIL_revisado.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 12,
+      "loaded": 12,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-32 PLANO DE OBRA CIVIL - AS-BUILT · CANALIZACION DESMONTE",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 32-Aprobado por interventoria/TEL-32 PLANO DE OBRA CIVIL - AS-BUILT.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 89,
+      "loaded": 89,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-32 PLANO DE OBRA CIVIL - AS-BUILT · DUCTERIA NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 32-Aprobado por interventoria/TEL-32 PLANO DE OBRA CIVIL - AS-BUILT.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-32 PLANO DE OBRA CIVIL - AS-BUILT · DUCTO EXISTENTE",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 32-Aprobado por interventoria/TEL-32 PLANO DE OBRA CIVIL - AS-BUILT.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 94,
+      "loaded": 94,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-32 PLANO DE OBRA CIVIL - AS-BUILT · FIBRA 11",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 32-Aprobado por interventoria/TEL-32 PLANO DE OBRA CIVIL - AS-BUILT.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 23,
+      "loaded": 23,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-32 PLANO DE OBRA CIVIL - AS-BUILT · DUCTERIA EXISTENTE",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 32-Aprobado por interventoria/TEL-32 PLANO DE OBRA CIVIL - AS-BUILT.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TEL-6 PLANO DE OBRA CIVIL - AS-BUILT - Revisado · DUCTERIA NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 6 Aprobado por interventoria/TEL-6 PLANO DE OBRA CIVIL - AS-BUILT - Revisado.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 68,
+      "loaded": 68,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 298 · CANALIZACION EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 41,
+      "loaded": 41,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 298 · CABLES COBRE EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 14,
+      "loaded": 14,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 298 · FIBRA EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 298 · FIBRA NUEVA PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 298 · CANALIZACION NUEVA PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 27,
+      "loaded": 27,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 298 · CABLES COBRE NUEVOS PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 10,
+      "loaded": 10,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 326 · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 326 · DUCTOEX",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 326 · CANALIZACION EXISTENTE",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL OBRA CIVIL PILA 326 · CANALIZACION EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · CANALIZACION EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 39,
+      "loaded": 39,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · CABLES COBRE EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 14,
+      "loaded": 14,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · FIBRA EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · FIBRA NUEVA PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · CABLES COBRE NUEVOS PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 10,
+      "loaded": 10,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · CANALIZACION NUEVA PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 32,
+      "loaded": 32,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 298 · DUCTERIA NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 22,
+      "loaded": 22,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 326 · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 326 · DUCTOEX",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 326 · CANALIZACION EXISTENTE PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "PLANO FINAL_OBRA CIVIL PILA 326 · CANALIZACION NUEVA PILA 298",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 326.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 104 · CANALIZACION EXISTENTE",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 104 · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 14,
+      "loaded": 14,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 104 · DUCTERIA NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 70,
+      "loaded": 70,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 104 · DUCTOEX",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 18,
+      "loaded": 18,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 104 · DUCTO EXISTENTE",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 12,
+      "loaded": 12,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 208-211 · CANALIZACION EXISTENTE",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 208-211.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 208-211 · CANALIZACION NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 208-211.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 9,
+      "loaded": 9,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 208-211 · DUCTERIA NUEVA",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 208-211.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 54,
+      "loaded": 54,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "TELEFONICA",
+      "name": "TAR Metro_interferencia pila 208-211 · DUCTOEX",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 208-211.dwg",
+      "crs": "ESRI:102233",
+      "sourceCount": 18,
+      "loaded": 18,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-01 · PFMETROGN01 · X_SUBFLUVA4",
+      "source": "11_Planos-TAR/VANTI/GN-01/As Built Gn-01/PFMETROGN01.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-01 · PFMETROGN01 · TA4CO",
+      "source": "11_Planos-TAR/VANTI/GN-01/As Built Gn-01/PFMETROGN01.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-01 · PFMETROGN01 · TA4DES",
+      "source": "11_Planos-TAR/VANTI/GN-01/As Built Gn-01/PFMETROGN01.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-01 · PFMETROGN01 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-01/As Built Gn-01/PFMETROGN01.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-03 · PF GN03 · TA10ADQ",
+      "source": "11_Planos-TAR/VANTI/GN-03/As Built Gn-03/PF GN03.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-03 · PF GN03 · TA10AS",
+      "source": "11_Planos-TAR/VANTI/GN-03/As Built Gn-03/PF GN03.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-03 · PF GN03 · X_PDA10",
+      "source": "11_Planos-TAR/VANTI/GN-03/As Built Gn-03/PF GN03.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 7,
+      "loaded": 7,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PFGN04.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04 · TA10DES",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PFGN04.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04_VALVULA · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PFGN04_VALVULA.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04_VALVULA · TA4DES",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PFGN04_VALVULA.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-04/PFGN04.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04 · TA10DES",
+      "source": "11_Planos-TAR/VANTI/GN-04/PFGN04.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04_VALVULA · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-04/PFGN04_VALVULA.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-04 · PFGN04_VALVULA · TA4DES",
+      "source": "11_Planos-TAR/VANTI/GN-04/PFGN04_VALVULA.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-05 · PFGN05-PHD1 · TA10AS",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 1/PFGN05-PHD1.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 6,
+      "loaded": 6,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-05 · PFGN05-PHD1 · X_SUBPDA10",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 1/PFGN05-PHD1.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-05 · PFGN05-PHD1 · TA10ADQ",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 1/PFGN05-PHD1.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-05 · PFGN05-PHD2 · X_SUBTERRA10",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 2/PFGN05-PHD2.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-05 · PFGN05 · TA10AS",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 3Y4/PFGN05.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-05 · PFGN05 · X_SUBPDA10",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 3Y4/PFGN05.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-06 · PFGN06 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-06/As Bulit Gn-06/PFGN06.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-06 · PFGN06 · X_SUTERRA4",
+      "source": "11_Planos-TAR/VANTI/GN-06/As Bulit Gn-06/PFGN06.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-06 · PFGN06 · TA4DES",
+      "source": "11_Planos-TAR/VANTI/GN-06/As Bulit Gn-06/PFGN06.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-08 · PFGN08 · TA14AS",
+      "source": "11_Planos-TAR/VANTI/GN-08/As Built Gn-08/PFGN08.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 5,
+      "loaded": 5,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-09 · PF GN09 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-09/As Built Gn-09/PF GN09.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 6,
+      "loaded": 6,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-09 · PF GN09 · X_PDA4",
+      "source": "11_Planos-TAR/VANTI/GN-09/As Built Gn-09/PF GN09.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 4,
+      "loaded": 4,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-09 · PF GN09 · TA4DES",
+      "source": "11_Planos-TAR/VANTI/GN-09/As Built Gn-09/PF GN09.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-10 · PFGN10 · X_SUBPDA4",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD1/PFGN10.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 3,
+      "loaded": 3,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-10 · PFGN10 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD1/PFGN10.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-10 · PFGN10-1 · X_SUTERRA4",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD2/PFGN10-1.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-10 · PFGN10-2 · X_SUBPDA4",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD3/PFGN10-2.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-10 · PFGN10-2 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD3/PFGN10-2.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 2,
+      "loaded": 2,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-10 · PFTAPONGN10 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/taponamiento/PFTAPONGN10.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
+    },
+    {
+      "operator": "VANTI",
+      "name": "GN-11 · PFGN11 · TA4AS",
+      "source": "11_Planos-TAR/VANTI/GN-11/As Built Gn-11/PFGN11.dwg",
+      "crs": "EPSG:3116",
+      "sourceCount": 1,
+      "loaded": 1,
+      "geometry": "LineString"
     }
   ],
   "rejected": [],
-  "features": 6586,
+  "features": 7862,
   "pending": [
-    "ENEL: planos DWG/PDF e IFC pendientes de extraccion y validacion de coordenadas",
-    "VANTI: planos DWG/PDF pendientes de extraccion y validacion de coordenadas",
-    "TELEFONICA: planos DWG/PDF pendientes de extraccion y validacion de coordenadas"
+    "Confirmacion del CRS por los operadores para los planos sin declaracion explicita.",
+    "Detalles locales, perfiles y esquemas sin ubicacion cartografica no se representan como redes."
   ],
-  "display": "Proyeccion en planta; no representa profundidad ni estado de obra. Se conservan las capas fuente sin deduplicar versiones.",
+  "display": "Vista en planta. Se conservan fuentes y versiones; las capas CAD con CRS inferido se identifican en sus atributos. No certifica profundidad ni estado de obra.",
   "displayToleranceMetres": 0.03,
   "formats": {
     ".7z": 1,
@@ -381,5 +1253,3435 @@
     "read": 92,
     "errors": 0,
     "status": "Ubicacion pendiente de validacion del sistema de referencia y seleccion de capas de red; no se han dibujado planos CAD completos como trazados."
+  },
+  "cadCoverage": [
+    {
+      "file": "002.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-00/PLANTA GENERAL-AS BUILT CRUCE 0.dwg",
+      "extractedCurves": 27,
+      "loaded": 19,
+      "excluded": [
+        {
+          "handle": "9999E03",
+          "layer": "Conductor ACSR 605",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B26C",
+          "layer": "Conductor ACSR 605",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B2D3",
+          "layer": "Cable de Guarda OPGW",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B2D6",
+          "layer": "Cable de Guarda OPGW",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B2F8",
+          "layer": "Cable de Guarda SHRIKE",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B2F9",
+          "layer": "Cable de Guarda SHRIKE",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B378",
+          "layer": "Cable de Guarda OPGW",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        },
+        {
+          "handle": "999B37A",
+          "layer": "Cable de Guarda OPGW",
+          "reason": "Muestra de convenciones del plano o simbolo circular; no es trazado"
+        }
+      ]
+    },
+    {
+      "file": "006.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-01/Civil/Subterráneo/3571-E000-01-CV-DW-003-Z.dwg",
+      "extractedCurves": 13,
+      "loaded": 13,
+      "excluded": []
+    },
+    {
+      "file": "007.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-01/Electromecánico/Aéreo/3571-E000-01-EL-DW-002-Z.dwg",
+      "extractedCurves": 76,
+      "loaded": 76,
+      "excluded": []
+    },
+    {
+      "file": "012.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-01/Electromecánico/Subterráneo/3571-E000-01-EL-DW-007-Z.dwg",
+      "extractedCurves": 20,
+      "loaded": 20,
+      "excluded": []
+    },
+    {
+      "file": "013.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-01/General/3571-E000-01-EL-DW-001-Z.dwg",
+      "extractedCurves": 49,
+      "loaded": 49,
+      "excluded": []
+    },
+    {
+      "file": "015.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 115 kV.dwg",
+      "extractedCurves": 87,
+      "loaded": 87,
+      "excluded": []
+    },
+    {
+      "file": "016.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-02/PLANTA GENERAL-AS BUILT CRUCE 2 - 57,5 kV.dwg",
+      "extractedCurves": 7,
+      "loaded": 7,
+      "excluded": []
+    },
+    {
+      "file": "053.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-05/CRUCE 5.dwg",
+      "extractedCurves": 22,
+      "loaded": 22,
+      "excluded": []
+    },
+    {
+      "file": "054.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-05/plano topografico catenarias cruce 3.dwg 2007.dwg",
+      "extractedCurves": 17,
+      "loaded": 17,
+      "excluded": []
+    },
+    {
+      "file": "056.dwg",
+      "source": "11_Planos-TAR/ENEL/COD-05/SDV-054-CR5-PL-3008 PL Planta, Perfil y Proy_B2.dwg",
+      "extractedCurves": 0,
+      "loaded": 0,
+      "excluded": []
+    },
+    {
+      "file": "058.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/ANEXO 1.3 OT-00179998 TAR METRO INTERFERENCIA 2 PILA 104.dwg",
+      "extractedCurves": 0,
+      "loaded": 0,
+      "excluded": []
+    },
+    {
+      "file": "059.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 16 Aprobado por interventoria/TEL-16 PLANO DE OBRA CIVIL_AS-BUILT.dwg",
+      "extractedCurves": 2,
+      "loaded": 2,
+      "excluded": []
+    },
+    {
+      "file": "060.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 17_Aprobado por interventoria/TEL-17 PLANO DE OBRA CIVIL_AS Revisado.dwg",
+      "extractedCurves": 91,
+      "loaded": 91,
+      "excluded": []
+    },
+    {
+      "file": "061.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 23-Aprobado por interventoria/TEL-23 PLANO DE OBRA CIVIL_revisado.dwg",
+      "extractedCurves": 65,
+      "loaded": 65,
+      "excluded": []
+    },
+    {
+      "file": "062.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 26_Aprobado por interventoria/TEL-26 PLANO DE OBRA CIVIL_Revisado.dwg",
+      "extractedCurves": 98,
+      "loaded": 0,
+      "excluded": [
+        {
+          "handle": "7993C",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157777.64704891527,
+            97826.13400278156,
+            157980.52401755203,
+            97918.55474705133
+          ]
+        },
+        {
+          "handle": "79F02",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157885.29313965634,
+            97762.09931162954,
+            157928.50324693747,
+            97797.80546582845
+          ]
+        },
+        {
+          "handle": "79F1E",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157930.00410972553,
+            97762.29272978951,
+            157950.11777281892,
+            97788.88262856058
+          ]
+        },
+        {
+          "handle": "95CE8",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157820.6238461946,
+            97846.20215242053,
+            157837.44504456504,
+            97896.47571633791
+          ]
+        },
+        {
+          "handle": "95CE9",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157820.97915806476,
+            97798.84325893222,
+            157883.34122492385,
+            97844.63957017579
+          ]
+        },
+        {
+          "handle": "96511",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157840.7113080153,
+            97881.85995581425,
+            157843.8035864477,
+            97884.95223424661
+          ]
+        },
+        {
+          "handle": "96513",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157845.40975606075,
+            97883.75962878099,
+            157848.50203449314,
+            97886.85190721335
+          ]
+        },
+        {
+          "handle": "96514",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157841.98223538144,
+            97885.15927374474,
+            157845.07451381383,
+            97888.2515521771
+          ]
+        },
+        {
+          "handle": "96515",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157847.03961273367,
+            97880.3971342725,
+            157848.55161273366,
+            97881.90913427249
+          ]
+        },
+        {
+          "handle": "96516",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157845.62867504763,
+            97880.94064034088,
+            157847.14067504762,
+            97882.45264034087
+          ]
+        },
+        {
+          "handle": "96517",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157844.21773736167,
+            97881.48414640944,
+            157845.72973736166,
+            97882.99614640942
+          ]
+        },
+        {
+          "handle": "969EB",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157952.19499089773,
+            97790.31865742538,
+            157980.30100804975,
+            97824.83782171374
+          ]
+        },
+        {
+          "handle": "970C3",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157892.2505816084,
+            97877.91404056286,
+            157894.24086364178,
+            97883.62603988808
+          ]
+        },
+        {
+          "handle": "970C4",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157895.9732475206,
+            97880.47476051585,
+            157897.72245152216,
+            97882.22396451738
+          ]
+        },
+        {
+          "handle": "970C5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157894.64738480453,
+            97883.36782078701,
+            157896.3965888061,
+            97885.11702478855
+          ]
+        },
+        {
+          "handle": "970C6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157896.69430895115,
+            97882.70646030176,
+            157898.4435129527,
+            97884.4556643033
+          ]
+        },
+        {
+          "handle": "970C7",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157894.17456188268,
+            97880.93079810153,
+            157894.9221267962,
+            97881.67836301509
+          ]
+        },
+        {
+          "handle": "970C8",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157894.39065505235,
+            97881.64644958245,
+            157895.13821996588,
+            97882.394014496
+          ]
+        },
+        {
+          "handle": "970C9",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157894.60674822208,
+            97882.36210106328,
+            157895.3543131356,
+            97883.10966597684
+          ]
+        },
+        {
+          "handle": "970CA",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157893.52448036423,
+            97881.11586818614,
+            157894.93037889167,
+            97885.83172796402
+          ]
+        },
+        {
+          "handle": "970E0",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157958.68064245072,
+            97849.08064352114,
+            157962.3805452314,
+            97854.04426964239
+          ]
+        },
+        {
+          "handle": "970E1",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157963.27297899342,
+            97850.07184503913,
+            157965.022182995,
+            97851.82104904066
+          ]
+        },
+        {
+          "handle": "970E2",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157962.9520574652,
+            97853.23802871148,
+            157964.70126146678,
+            97854.98723271301
+          ]
+        },
+        {
+          "handle": "970E3",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157964.67588265167,
+            97851.95127975382,
+            157966.42508665324,
+            97853.70048375535
+          ]
+        },
+        {
+          "handle": "970E4",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157961.5829553021,
+            97851.27261845562,
+            157962.33052021562,
+            97852.02018336918
+          ]
+        },
+        {
+          "handle": "970E5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157962.01850885275,
+            97851.88019265242,
+            157962.76607376628,
+            97852.62775756598
+          ]
+        },
+        {
+          "handle": "970E6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157962.45406240344,
+            97852.48776684912,
+            157963.20162731697,
+            97853.23533176268
+          ]
+        },
+        {
+          "handle": "970E7",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157960.92677177486,
+            97851.79832151988,
+            157963.77979476663,
+            97855.80782821304
+          ]
+        },
+        {
+          "handle": "970EE",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157839.76641920896,
+            97879.52649447079,
+            157849.17127158138,
+            97882.42523590993
+          ]
+        },
+        {
+          "handle": "970EF",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157832.84590723738,
+            97879.79726022226,
+            157844.74881478542,
+            97883.45020423611
+          ]
+        },
+        {
+          "handle": "5F756",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157931.69935900674,
+            97860.56802100639,
+            157932.9864513265,
+            97861.72018709604
+          ]
+        },
+        {
+          "handle": "97193",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157870.04030963132,
+            97834.0871095619,
+            157873.13258806372,
+            97837.17938799426
+          ]
+        },
+        {
+          "handle": "97194",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157869.89273522783,
+            97839.15291583647,
+            157872.98501366022,
+            97842.24519426883
+          ]
+        },
+        {
+          "handle": "97195",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157867.38871423574,
+            97836.42586928337,
+            157870.48099266813,
+            97839.51814771573
+          ]
+        },
+        {
+          "handle": "97196",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157874.8683882423,
+            97839.286574662,
+            157876.38038824228,
+            97840.79857466198
+          ]
+        },
+        {
+          "handle": "97197",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157873.86822872478,
+            97838.1526324501,
+            157875.38022872477,
+            97839.66463245009
+          ]
+        },
+        {
+          "handle": "97198",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157872.86806920724,
+            97837.01869023833,
+            157874.38006920723,
+            97838.53069023832
+          ]
+        },
+        {
+          "handle": "97199",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157871.6400200834,
+            97832.95660249102,
+            157877.6278403165,
+            97840.76684953792
+          ]
+        },
+        {
+          "handle": "9719A",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157860.63974426547,
+            97816.59783284692,
+            157875.74454346762,
+            97837.09422621934
+          ]
+        },
+        {
+          "handle": "5F756",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157834.32410112754,
+            97891.36510151187,
+            157835.6111934473,
+            97892.51726760152
+          ]
+        },
+        {
+          "handle": "971A9",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157932.5177503318,
+            97861.5145233514,
+            157932.86962291555,
+            97862.93855046091
+          ]
+        },
+        {
+          "handle": "971AA",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157932.56441470387,
+            97861.49589820359,
+            157933.6216981761,
+            97862.66127420677
+          ]
+        },
+        {
+          "handle": "971BB",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157959.36691927706,
+            97765.10244818508,
+            157962.45919770945,
+            97768.19472661744
+          ]
+        },
+        {
+          "handle": "971BC",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157957.2481759876,
+            97762.52045324289,
+            157960.34045442,
+            97765.61273167525
+          ]
+        },
+        {
+          "handle": "971BD",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157954.1797521435,
+            97764.82485634937,
+            157957.2720305759,
+            97767.91713478173
+          ]
+        },
+        {
+          "handle": "971BE",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157957.85342223482,
+            97767.13121840334,
+            157959.3654222348,
+            97768.64321840333
+          ]
+        },
+        {
+          "handle": "971BF",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157956.6911689135,
+            97768.09833329695,
+            157958.2031689135,
+            97769.61033329694
+          ]
+        },
+        {
+          "handle": "971C0",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157955.52891559232,
+            97769.06544819064,
+            157957.0409155923,
+            97770.57744819063
+          ]
+        },
+        {
+          "handle": "971C1",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157956.22471042775,
+            97767.25305343344,
+            157963.41802496722,
+            97772.44619731932
+          ]
+        },
+        {
+          "handle": "971C2",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157943.84899092212,
+            97769.4741506918,
+            157961.0355184013,
+            97779.6802917454
+          ]
+        },
+        {
+          "handle": "971D6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157892.60941732678,
+            97765.6510601801,
+            157895.70169575917,
+            97768.74333861246
+          ]
+        },
+        {
+          "handle": "971D7",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157892.22625560642,
+            97770.23333952269,
+            157895.31853403882,
+            97773.32561795505
+          ]
+        },
+        {
+          "handle": "971D8",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157889.86622079439,
+            97767.73823412081,
+            157892.95849922678,
+            97770.83051255318
+          ]
+        },
+        {
+          "handle": "971D9",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157894.38005196225,
+            97764.39286322327,
+            157898.95943307667,
+            97769.86747132218
+          ]
+        },
+        {
+          "handle": "971DA",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157896.62933848295,
+            97766.48079556876,
+            157907.88735096113,
+            97779.13501015004
+          ]
+        },
+        {
+          "handle": "971DB",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157894.90177580417,
+            97768.25917900012,
+            157897.99405423657,
+            97771.35145743248
+          ]
+        },
+        {
+          "handle": "971ED",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157973.7785502643,
+            97797.63820730124,
+            157976.8708286967,
+            97800.7304857336
+          ]
+        },
+        {
+          "handle": "971EE",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157978.93539673812,
+            97793.23695373377,
+            157982.0276751705,
+            97796.32923216613
+          ]
+        },
+        {
+          "handle": "971EF",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157976.31610256087,
+            97795.40418159221,
+            157979.40838099326,
+            97798.49646002457
+          ]
+        },
+        {
+          "handle": "971F0",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157975.32577948924,
+            97795.07437735467,
+            157982.7369470424,
+            97801.54960287787
+          ]
+        },
+        {
+          "handle": "971F1",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157968.2190973624,
+            97798.42090129915,
+            157979.78401028854,
+            97809.99909669344
+          ]
+        },
+        {
+          "handle": "971F4",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157976.58056916783,
+            97792.56897986433,
+            157978.50401306382,
+            97794.49242376036
+          ]
+        },
+        {
+          "handle": "971F5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157975.03777090664,
+            97793.9448980535,
+            157976.96121480264,
+            97795.86834194952
+          ]
+        },
+        {
+          "handle": "971F6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157973.52221993904,
+            97795.31995433492,
+            157975.44566383504,
+            97797.24339823094
+          ]
+        },
+        {
+          "handle": "972AB",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157960.74690093764,
+            97852.67783566721,
+            157967.61193189299,
+            97853.73308340722
+          ]
+        },
+        {
+          "handle": "972AC",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157960.0777411777,
+            97851.37614674342,
+            157968.06985266093,
+            97852.67783566721
+          ]
+        },
+        {
+          "handle": "972B5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157936.23191924364,
+            97860.74888573865,
+            157938.35188369497,
+            97861.73636968657
+          ]
+        },
+        {
+          "handle": "972B6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157937.2490526233,
+            97860.40091905615,
+            157938.88163517162,
+            97861.27761932135
+          ]
+        },
+        {
+          "handle": "972BB",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157835.04647006522,
+            97892.34992926617,
+            157836.91560265352,
+            97896.65772055142
+          ]
+        },
+        {
+          "handle": "972BC",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157835.25796569893,
+            97892.26551502751,
+            157837.09537229434,
+            97896.5959218321
+          ]
+        },
+        {
+          "handle": "972BD",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157834.1712682371,
+            97889.77383674504,
+            157834.80311458238,
+            97891.56664924495
+          ]
+        },
+        {
+          "handle": "974D3",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157975.93245124855,
+            97829.28333426383,
+            157978.05241569987,
+            97830.27081821175
+          ]
+        },
+        {
+          "handle": "974EC",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157973.8381691919,
+            97806.19351718834,
+            157987.215941925,
+            97822.53433228236
+          ]
+        },
+        {
+          "handle": "974ED",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157983.6021652094,
+            97815.70758726673,
+            157988.99437344592,
+            97820.49492516536
+          ]
+        },
+        {
+          "handle": "974EE",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157985.39786846781,
+            97821.20258362315,
+            157987.215941925,
+            97822.53433228236
+          ]
+        },
+        {
+          "handle": "97514",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157955.83361452149,
+            97844.22175236538,
+            157960.8068649711,
+            97849.57581769011
+          ]
+        },
+        {
+          "handle": "97521",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157932.13332509843,
+            97757.5804808526,
+            157945.51109783154,
+            97773.92129594662
+          ]
+        },
+        {
+          "handle": "97522",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157932.03272931935,
+            97743.12122394955,
+            157950.6126062734,
+            97759.2408000884
+          ]
+        },
+        {
+          "handle": "97532",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157932.0666413547,
+            97757.5804808526,
+            157932.55889523833,
+            97758.50330512699
+          ]
+        },
+        {
+          "handle": "9773B",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157831.22950290734,
+            97867.11585342747,
+            157836.32127502435,
+            97881.99324360397
+          ]
+        },
+        {
+          "handle": "9773C",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157830.47678899637,
+            97857.85341262832,
+            157859.87212918117,
+            97868.65911596658
+          ]
+        },
+        {
+          "handle": "9773D",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157831.0744393388,
+            97867.11585342747,
+            157831.41584530525,
+            97867.77716366501
+          ]
+        },
+        {
+          "handle": "97787",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157828.35424183513,
+            97820.89938070535,
+            157846.15869852097,
+            97835.8357251012
+          ]
+        },
+        {
+          "handle": "97788",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157769.65685270273,
+            97738.10172644319,
+            157843.01068416805,
+            97824.77415347699
+          ]
+        },
+        {
+          "handle": "97789",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157843.94903907971,
+            97820.89938070535,
+            157846.15869852097,
+            97823.25367133693
+          ]
+        },
+        {
+          "handle": "98334",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157734.43000885376,
+            97691.33073718406,
+            158046.04915713682,
+            98001.0159125347
+          ]
+        },
+        {
+          "handle": "9845F",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157949.89830412733,
+            97787.86724714043,
+            157952.93636666329,
+            97790.9460256512
+          ]
+        },
+        {
+          "handle": "98571",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157979.67780213867,
+            97823.98839508097,
+            157982.71586467462,
+            97827.06717359174
+          ]
+        },
+        {
+          "handle": "98573",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157976.69486717824,
+            97828.54876870115,
+            157978.81483162957,
+            97829.53625264906
+          ]
+        },
+        {
+          "handle": "98575",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157960.17426596064,
+            97840.57579331886,
+            157969.36982014147,
+            97849.78441658239
+          ]
+        },
+        {
+          "handle": "993A0",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157809.94325313173,
+            97907.04922921797,
+            157811.9728133875,
+            97912.87148324962
+          ]
+        },
+        {
+          "handle": "993A1",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157813.7051972663,
+            97909.72020387738,
+            157815.45440126787,
+            97911.46940787892
+          ]
+        },
+        {
+          "handle": "993A2",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157812.37933455023,
+            97912.61326414855,
+            157814.1285385518,
+            97914.36246815008
+          ]
+        },
+        {
+          "handle": "993A3",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157814.42625869685,
+            97911.9519036633,
+            157816.17546269842,
+            97913.70110766483
+          ]
+        },
+        {
+          "handle": "993A4",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157811.9065116284,
+            97910.17624146306,
+            157812.65407654192,
+            97910.92380637662
+          ]
+        },
+        {
+          "handle": "993A5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157812.12260479806,
+            97910.89189294398,
+            157812.8701697116,
+            97911.63945785754
+          ]
+        },
+        {
+          "handle": "993A6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157812.3386979678,
+            97911.60754442481,
+            157813.08626288132,
+            97912.35510933837
+          ]
+        },
+        {
+          "handle": "993A7",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            157811.25643010993,
+            97910.36131154768,
+            157812.66232863738,
+            97915.07717132555
+          ]
+        }
+      ]
+    },
+    {
+      "file": "063.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 32-Aprobado por interventoria/TEL-32 PLANO DE OBRA CIVIL - AS-BUILT.dwg",
+      "extractedCurves": 357,
+      "loaded": 210,
+      "excluded": [
+        {
+          "handle": "714",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2757.5206058144995,
+            2536.2751270763747,
+            2757.830696721767,
+            2536.373971909421
+          ]
+        },
+        {
+          "handle": "715",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2865.652672867016,
+            2735.5668412170835,
+            2875.049249577294,
+            2735.894872752635
+          ]
+        },
+        {
+          "handle": "716",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2863.5520684632957,
+            2675.252467238175,
+            2872.181158033871,
+            2675.7223335973013
+          ]
+        },
+        {
+          "handle": "717",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2844.424183246623,
+            2620.7421373415764,
+            2871.9255260731316,
+            2621.884440091604
+          ]
+        },
+        {
+          "handle": "718",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2789.336923679507,
+            2556.642192652128,
+            2791.0861276810547,
+            2558.3913966536757
+          ]
+        },
+        {
+          "handle": "719",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2790.263298935747,
+            2558.5836161087636,
+            2792.012502937295,
+            2560.3328201103113
+          ]
+        },
+        {
+          "handle": "71A",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2787.2202481203376,
+            2557.65219171073,
+            2788.9694521218853,
+            2559.401395712278
+          ]
+        },
+        {
+          "handle": "71B",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2788.146623376607,
+            2559.593615167366,
+            2789.8958273781545,
+            2561.3428191689136
+          ]
+        },
+        {
+          "handle": "71C",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2791.4535992386473,
+            2555.632193593511,
+            2793.202803240195,
+            2557.381397595059
+          ]
+        },
+        {
+          "handle": "71D",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2792.3799744948874,
+            2557.573617050176,
+            2794.129178496435,
+            2559.3228210517236
+          ]
+        },
+        {
+          "handle": "71E",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2787.170513038554,
+            2555.9247382522203,
+            2787.950208208759,
+            2556.704433422425
+          ]
+        },
+        {
+          "handle": "71F",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2786.2270200503713,
+            2556.374938107246,
+            2787.006715220576,
+            2557.154633277451
+          ]
+        },
+        {
+          "handle": "720",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2788.1140060267076,
+            2555.4745383972236,
+            2788.8937011969124,
+            2556.2542335674284
+          ]
+        },
+        {
+          "handle": "721",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2790.7190478226125,
+            2554.231347159109,
+            2791.4987429928174,
+            2555.011042329314
+          ]
+        },
+        {
+          "handle": "722",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2789.77555483443,
+            2554.681547014106,
+            2790.5552500046347,
+            2555.461242184311
+          ]
+        },
+        {
+          "handle": "723",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2791.6625408107952,
+            2553.7811473040833,
+            2792.442235981,
+            2554.560842474288
+          ]
+        },
+        {
+          "handle": "724",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2784.476004715414,
+            2537.2045355038335,
+            2793.8200113749353,
+            2556.8485098366127
+          ]
+        },
+        {
+          "handle": "725",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.3745186516417,
+            2554.2739608756083,
+            2747.1237226531894,
+            2556.023164877156
+          ]
+        },
+        {
+          "handle": "726",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.414376733296,
+            2556.424706673438,
+            2747.163580734844,
+            2558.1739106749856
+          ]
+        },
+        {
+          "handle": "727",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2743.029625244347,
+            2554.31741694243,
+            2744.7788292458945,
+            2556.066620943978
+          ]
+        },
+        {
+          "handle": "728",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2743.0694833261177,
+            2556.4681627402306,
+            2744.8186873276654,
+            2558.2173667417783
+          ]
+        },
+        {
+          "handle": "729",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2747.7194120588347,
+            2554.2305048088156,
+            2749.4686160603824,
+            2555.9797088103633
+          ]
+        },
+        {
+          "handle": "72A",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2747.7592701405474,
+            2556.381250606558,
+            2749.508474142095,
+            2558.1304546081055
+          ]
+        },
+        {
+          "handle": "72B",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2750.0088074698388,
+            2554.2077112334364,
+            2751.7580114713865,
+            2555.956915234984
+          ]
+        },
+        {
+          "handle": "72C",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2750.1041635478277,
+            2556.337794539736,
+            2751.8533675493754,
+            2558.0869985412837
+          ]
+        },
+        {
+          "handle": "72D",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2730.3149299199886,
+            2536.862502801878,
+            2751.557127193724,
+            2554.175426822525
+          ]
+        },
+        {
+          "handle": "72E",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2696.8977624487407,
+            2599.9581092237195,
+            2698.6469664502883,
+            2601.707313225267
+          ]
+        },
+        {
+          "handle": "72F",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2696.945298009882,
+            2602.10869903209,
+            2698.69450201143,
+            2603.8579030336377
+          ]
+        },
+        {
+          "handle": "730",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2694.5530391120656,
+            2600.0099358152793,
+            2696.3022431136133,
+            2601.759139816827
+          ]
+        },
+        {
+          "handle": "731",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2694.600574673236,
+            2602.1605256236353,
+            2696.349778674784,
+            2603.909729625183
+          ]
+        },
+        {
+          "handle": "732",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2699.242485785401,
+            2599.906282632189,
+            2700.991689786949,
+            2601.6554866337365
+          ]
+        },
+        {
+          "handle": "733",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2699.2900213465427,
+            2602.056872440545,
+            2701.0392253480904,
+            2603.8060764420925
+          ]
+        },
+        {
+          "handle": "734",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2695.458769560458,
+            2598.258103125268,
+            2696.238464730663,
+            2599.037798295473
+          ]
+        },
+        {
+          "handle": "735",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2694.413625906834,
+            2598.2812044576763,
+            2695.193321077039,
+            2599.060899627881
+          ]
+        },
+        {
+          "handle": "736",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2696.503913214024,
+            2598.235001792845,
+            2697.283608384229,
+            2599.01469696305
+          ]
+        },
+        {
+          "handle": "737",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2699.389685196163,
+            2598.171069954454,
+            2700.169380366368,
+            2598.950765124659
+          ]
+        },
+        {
+          "handle": "738",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2698.3445415425826,
+            2598.194171286877,
+            2699.1242367127875,
+            2598.973866457082
+          ]
+        },
+        {
+          "handle": "739",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2700.434828849758,
+            2598.1479686220314,
+            2701.214524019963,
+            2598.927663792236
+          ]
+        },
+        {
+          "handle": "73A",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2697.2410510009377,
+            2596.3859434855312,
+            2711.2524840109127,
+            2596.8442116566202
+          ]
+        },
+        {
+          "handle": "75F",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2701.5421734975343,
+            2712.8528410939025,
+            2703.291377499082,
+            2714.60204509545
+          ]
+        },
+        {
+          "handle": "760",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2701.600975193108,
+            2715.0031523537027,
+            2703.3501791946555,
+            2716.7523563552504
+          ]
+        },
+        {
+          "handle": "761",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2699.197753853975,
+            2712.916950812737,
+            2700.9469578555227,
+            2714.6661548142847
+          ]
+        },
+        {
+          "handle": "762",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2699.2565555495776,
+            2715.0672620725372,
+            2701.0057595511253,
+            2716.816466074085
+          ]
+        },
+        {
+          "handle": "763",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2703.88659314105,
+            2712.788731375039,
+            2705.6357971425978,
+            2714.5379353765866
+          ]
+        },
+        {
+          "handle": "764",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2703.9453948366527,
+            2714.9390426348536,
+            2705.6945988382004,
+            2716.6882466364013
+          ]
+        },
+        {
+          "handle": "765",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2700.0917612046483,
+            2711.1629433525864,
+            2700.871456374853,
+            2711.942638522791
+          ]
+        },
+        {
+          "handle": "766",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2699.04675292007,
+            2711.1915198011316,
+            2699.826448090275,
+            2711.9712149713364
+          ]
+        },
+        {
+          "handle": "767",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2701.1367694891683,
+            2711.1343669040557,
+            2701.916464659373,
+            2711.9140620742605
+          ]
+        },
+        {
+          "handle": "768",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2704.0221669347243,
+            2711.055317589174,
+            2704.801862104929,
+            2711.835012759379
+          ]
+        },
+        {
+          "handle": "769",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2702.9771586501606,
+            2711.0838940377193,
+            2703.7568538203654,
+            2711.863589207924
+          ]
+        },
+        {
+          "handle": "76A",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2705.067175219288,
+            2711.026741140658,
+            2705.846870389493,
+            2711.806436310863
+          ]
+        },
+        {
+          "handle": "76B",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2702.313101092879,
+            2707.903066449033,
+            2717.561913129148,
+            2708.6333960124666
+          ]
+        },
+        {
+          "handle": "78D",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2865.888282602954,
+            2738.971775011697,
+            2867.6374866045016,
+            2740.7209790132447
+          ]
+        },
+        {
+          "handle": "78E",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2863.748416736892,
+            2739.1914798788775,
+            2865.4976207384398,
+            2740.9406838804252
+          ]
+        },
+        {
+          "handle": "78F",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2864.965943400051,
+            2737.4134802847307,
+            2865.745638570256,
+            2738.1931754549355
+          ]
+        },
+        {
+          "handle": "790",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2866.0103786653503,
+            2737.3686037338825,
+            2866.790073835555,
+            2738.1482989040874
+          ]
+        },
+        {
+          "handle": "791",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2863.9215081347807,
+            2737.4583568355497,
+            2864.7012033049855,
+            2738.2380520057545
+          ]
+        },
+        {
+          "handle": "7A5",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2847.043388784233,
+            2623.6234932837824,
+            2848.7925927857805,
+            2625.37269728533
+          ]
+        },
+        {
+          "handle": "7A6",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2849.1923311610544,
+            2623.526835047959,
+            2850.941535162602,
+            2625.276039049507
+          ]
+        },
+        {
+          "handle": "7A7",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2848.5116319005333,
+            2622.2817165412466,
+            2849.291327070738,
+            2623.0614117114515
+          ]
+        },
+        {
+          "handle": "7A8",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2849.5560671658473,
+            2622.2368399903985,
+            2850.335762336052,
+            2623.0165351606033
+          ]
+        },
+        {
+          "handle": "7A9",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2847.467196635263,
+            2622.3265930920657,
+            2848.246891805468,
+            2623.1062882622705
+          ]
+        },
+        {
+          "handle": "7C0",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2870.652025260848,
+            2719.954771073104,
+            2871.2984703709826,
+            2735.6660724347075
+          ]
+        },
+        {
+          "handle": "7C1",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2851.9262841189648,
+            2733.654067037676,
+            2872.5172996818455,
+            2733.707587595205
+          ]
+        },
+        {
+          "handle": "7D7",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2713.945712619521,
+            2691.2720780675645,
+            2714.6781823791116,
+            2707.8605065949287
+          ]
+        },
+        {
+          "handle": "7D8",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2624.472606704092,
+            2705.0439883681447,
+            2714.5538177097787,
+            2705.147119305524
+          ]
+        },
+        {
+          "handle": "7D9",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2713.945712619521,
+            2691.2720780675645,
+            2714.3299129594543,
+            2691.847060903083
+          ]
+        },
+        {
+          "handle": "80C",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2706.529583373618,
+            2580.0821866267706,
+            2707.2620531332086,
+            2596.670615154135
+          ]
+        },
+        {
+          "handle": "80D",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2689.056169073201,
+            2593.7396925669655,
+            2708.3948577946157,
+            2593.781482591343
+          ]
+        },
+        {
+          "handle": "80E",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2706.529583373618,
+            2580.0821866267706,
+            2706.9137837135513,
+            2580.657169462289
+          ]
+        },
+        {
+          "handle": "81D",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2868.4527163822077,
+            2659.435512220405,
+            2869.0991614923423,
+            2675.1468135820087
+          ]
+        },
+        {
+          "handle": "81E",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2853.9744393771853,
+            2673.1348081849774,
+            2870.3179908032052,
+            2673.2638440497594
+          ]
+        },
+        {
+          "handle": "81F",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2868.4527163822077,
+            2659.435512220405,
+            2868.836916722141,
+            2660.0104950559235
+          ]
+        },
+        {
+          "handle": "828",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2866.991866395403,
+            2603.9256126029413,
+            2867.638311505538,
+            2619.636913964545
+          ]
+        },
+        {
+          "handle": "829",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2852.5135893903807,
+            2617.6249085675136,
+            2868.8571408164007,
+            2617.7539444322956
+          ]
+        },
+        {
+          "handle": "835",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2814.062408094602,
+            2588.921284215239,
+            2829.7659043729673,
+            2589.735585382403
+          ]
+        },
+        {
+          "handle": "836",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2814.7922785413703,
+            2535.87438265763,
+            2816.0873231748574,
+            2590.9328445542105
+          ]
+        },
+        {
+          "handle": "85E",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2707.8370922738704,
+            2532.154298578016,
+            2875.467061313686,
+            2754.334304457463
+          ]
+        },
+        {
+          "handle": "868",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2750.5339024028985,
+            2730.363304957246,
+            2753.4139024028987,
+            2733.243304957246
+          ]
+        },
+        {
+          "handle": "869",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2746.974334784249,
+            2730.5939435777186,
+            2749.854334784249,
+            2733.4739435777187
+          ]
+        },
+        {
+          "handle": "86A",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2750.761938173226,
+            2733.882701410949,
+            2753.641938173226,
+            2736.762701410949
+          ]
+        },
+        {
+          "handle": "86B",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2747.202370555275,
+            2734.113340031538,
+            2750.0823705552752,
+            2736.993340031538
+          ]
+        },
+        {
+          "handle": "86C",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2742.9609196118854,
+            2732.1993085153717,
+            2744.5322255812516,
+            2753.2566119771564
+          ]
+        },
+        {
+          "handle": "86D",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.3732544534596,
+            2726.680982209471,
+            2747.882339988968,
+            2737.4785636858924
+          ]
+        },
+        {
+          "handle": "86E",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2750.519173268655,
+            2727.117827659102,
+            2753.399173268655,
+            2729.9978276591023
+          ]
+        },
+        {
+          "handle": "86F",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2746.959605649991,
+            2727.3484662795895,
+            2749.839605649991,
+            2730.2284662795896
+          ]
+        },
+        {
+          "handle": "870",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.929923987607,
+            2735.675004145361,
+            2746.292335069966,
+            2737.0374152277204
+          ]
+        },
+        {
+          "handle": "871",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.897492314814,
+            2734.0650744860736,
+            2746.2599033971733,
+            2735.427485568433
+          ]
+        },
+        {
+          "handle": "872",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.9610178417,
+            2732.366934062445,
+            2746.3234289240595,
+            2733.7293451448045
+          ]
+        },
+        {
+          "handle": "873",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.9287556382274,
+            2729.700250467676,
+            2746.2911667205867,
+            2731.0626615500355
+          ]
+        },
+        {
+          "handle": "874",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.838403804862,
+            2728.132199050798,
+            2746.2008148872214,
+            2729.4946101331575
+          ]
+        },
+        {
+          "handle": "875",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.7650099514226,
+            2726.4169128976187,
+            2746.127421033782,
+            2727.779323979978
+          ]
+        },
+        {
+          "handle": "876",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.1084308134177,
+            2735.897700280393,
+            2746.1030766159693,
+            2736.828726755897
+          ]
+        },
+        {
+          "handle": "877",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.1065260075575,
+            2735.9247689730455,
+            2746.1249176231668,
+            2736.820198065243
+          ]
+        },
+        {
+          "handle": "878",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.079775210166,
+            2734.269419377617,
+            2746.0744210127177,
+            2735.2004458531064
+          ]
+        },
+        {
+          "handle": "879",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.077870404306,
+            2734.2964880702693,
+            2746.0962620199152,
+            2735.191917162467
+          ]
+        },
+        {
+          "handle": "87A",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.140797981063,
+            2732.582615625017,
+            2746.1354437836144,
+            2733.513642100521
+          ]
+        },
+        {
+          "handle": "87B",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.1388931752026,
+            2732.6096843176692,
+            2746.157284790812,
+            2733.505113409852
+          ]
+        },
+        {
+          "handle": "87C",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.121850497557,
+            2729.8992765387575,
+            2746.116496300123,
+            2730.8303030142615
+          ]
+        },
+        {
+          "handle": "87D",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.119945691711,
+            2729.9263452314244,
+            2746.1383373073204,
+            2730.821774323622
+          ]
+        },
+        {
+          "handle": "87E",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.0165681849776,
+            2728.3398885503757,
+            2746.011213987529,
+            2729.270915025865
+          ]
+        },
+        {
+          "handle": "87F",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2745.0146633791173,
+            2728.366957243028,
+            2746.0330549947266,
+            2729.262386335211
+          ]
+        },
+        {
+          "handle": "880",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.945663309294,
+            2726.640728365446,
+            2745.9403091118456,
+            2727.5717548409357
+          ]
+        },
+        {
+          "handle": "881",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2744.943758503434,
+            2726.6677970580986,
+            2745.9621501190577,
+            2727.563226150296
+          ]
+        },
+        {
+          "handle": "882",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2751.038644876464,
+            2730.8322512340583,
+            2753.1361263230083,
+            2732.7882633362224
+          ]
+        },
+        {
+          "handle": "883",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2751.103674046886,
+            2730.760452870998,
+            2753.0710971527024,
+            2732.860061699399
+          ]
+        },
+        {
+          "handle": "884",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2748.084146772294,
+            2731.720105023106,
+            2748.735447060014,
+            2732.371405310826
+          ]
+        },
+        {
+          "handle": "885",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2747.3647735879804,
+            2731.06832546897,
+            2749.4622550345102,
+            2733.024337571149
+          ]
+        },
+        {
+          "handle": "886",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2747.4298027584027,
+            2730.9965271059245,
+            2749.397225864219,
+            2733.096135934311
+          ]
+        },
+        {
+          "handle": "8AE",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2721.6497825649003,
+            2753.6995246473725,
+            2723.327236579995,
+            2755.329101846981
+          ]
+        },
+        {
+          "handle": "8AF",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2722.0886561128737,
+            2753.769877024044,
+            2723.4574107921962,
+            2755.0887169561665
+          ]
+        },
+        {
+          "handle": "8B0",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2763.1055755761354,
+            2751.534626209983,
+            2764.78302959123,
+            2753.164203409591
+          ]
+        },
+        {
+          "handle": "8B1",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2763.5444491241087,
+            2751.6049785866544,
+            2764.9132038034313,
+            2752.923818518777
+          ]
+        },
+        {
+          "handle": "8B2",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2827.3638372235478,
+            2728.341698105935,
+            2830.243837223548,
+            2731.221698105935
+          ]
+        },
+        {
+          "handle": "8B3",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2823.8013247141103,
+            2728.5211985920837,
+            2826.6813247141104,
+            2731.401198592084
+          ]
+        },
+        {
+          "handle": "8B4",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2827.541311974321,
+            2731.8640062161653,
+            2830.4213119743213,
+            2734.7440062161654
+          ]
+        },
+        {
+          "handle": "8B5",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2819.5034391296376,
+            2730.3760916623487,
+            2821.075938340671,
+            2749.3220177971434
+          ]
+        },
+        {
+          "handle": "8B6",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.05657042,
+            2728.0671358830496,
+            2824.350844075352,
+            2735.6563413980384
+          ]
+        },
+        {
+          "handle": "8B7",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.760186688372,
+            2732.561698763338,
+            2823.1225977707313,
+            2733.9241098456973
+          ]
+        },
+        {
+          "handle": "8B8",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.6789017150672,
+            2730.9534953948582,
+            2823.0413127974266,
+            2732.3159064772176
+          ]
+        },
+        {
+          "handle": "8B9",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.6908521509845,
+            2729.254209198259,
+            2823.053263233344,
+            2730.6166202806185
+          ]
+        },
+        {
+          "handle": "8BA",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.926358147919,
+            2732.7950993268805,
+            2822.9488062526816,
+            2733.6955050374872
+          ]
+        },
+        {
+          "handle": "8BB",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.952455969704,
+            2732.79130082789,
+            2822.9431982139813,
+            2733.7172298464047
+          ]
+        },
+        {
+          "handle": "8BC",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.852034353682,
+            2731.1952291413963,
+            2822.87448245843,
+            2732.095634852003
+          ]
+        },
+        {
+          "handle": "8BD",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.878132175467,
+            2731.191430642406,
+            2822.8688744197298,
+            2732.1173596609206
+          ]
+        },
+        {
+          "handle": "8BE",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.882425412392,
+            2729.505288194885,
+            2822.9048735171546,
+            2730.4056939054917
+          ]
+        },
+        {
+          "handle": "8BF",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2821.9085232341913,
+            2729.50148969588,
+            2822.8992654784397,
+            2730.427418714409
+          ]
+        },
+        {
+          "handle": "8C0",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2824.137921454256,
+            2728.994737842999,
+            2826.29380971339,
+            2730.8861810952712
+          ]
+        },
+        {
+          "handle": "8C1",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2824.264473372563,
+            2728.8612789524686,
+            2826.1672577951995,
+            2731.019639985918
+          ]
+        },
+        {
+          "handle": "8C2",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2827.731328540658,
+            2728.83072396818,
+            2829.887216799778,
+            2730.7221672204523
+          ]
+        },
+        {
+          "handle": "8C3",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2827.8578804589506,
+            2728.6972650776643,
+            2829.760664881587,
+            2730.8556261110843
+          ]
+        },
+        {
+          "handle": "8C4",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2823.9787994654657,
+            2732.0435067025323,
+            2826.858799465466,
+            2734.9235067025324
+          ]
+        },
+        {
+          "handle": "8C5",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2824.3307055513014,
+            2732.5507281124937,
+            2826.4865938104504,
+            2734.4421713647807
+          ]
+        },
+        {
+          "handle": "8C6",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2824.457257469623,
+            2732.417269221978,
+            2826.360041892245,
+            2734.575630255398
+          ]
+        },
+        {
+          "handle": "8C7",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2827.9218797133817,
+            2732.371489135321,
+            2830.0777679725306,
+            2734.262932387608
+          ]
+        },
+        {
+          "handle": "8C8",
+          "layer": "FIBRA 11",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2828.0484316317034,
+            2732.2380302448055,
+            2829.9512160543254,
+            2734.3963912782256
+          ]
+        },
+        {
+          "handle": "8C9",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2742.60256863048,
+            2727.5596673317395,
+            2753.693719341596,
+            2738.3025757153428
+          ]
+        },
+        {
+          "handle": "8CA",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2743.0876774558,
+            2726.1040405245058,
+            2755.149414441259,
+            2737.263065340512
+          ]
+        },
+        {
+          "handle": "8F3",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2865.6384787606094,
+            2521.71514369529,
+            2868.587374873534,
+            2532.154298578016
+          ]
+        },
+        {
+          "handle": "8FA",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2714.0976330352732,
+            2752.014505262827,
+            2766.3271509932256,
+            2755.1412385161293
+          ]
+        },
+        {
+          "handle": "8FB",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2694.1526647736773,
+            2597.7491511554745,
+            2701.3399344524387,
+            2597.7551519544704
+          ]
+        },
+        {
+          "handle": "8FC",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2697.2410510009377,
+            2596.8442116566202,
+            2697.257986310595,
+            2597.6960630708545
+          ]
+        },
+        {
+          "handle": "8FD",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2698.7381881842175,
+            2710.5227051427846,
+            2706.18623059703,
+            2710.6222451899575
+          ]
+        },
+        {
+          "handle": "8FE",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2702.313101092879,
+            2708.6333960124666,
+            2702.4126294992766,
+            2710.5227051427846
+          ]
+        },
+        {
+          "handle": "8FF",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2863.584325132384,
+            2736.930479596229,
+            2867.7073815237545,
+            2737.2236347939233
+          ]
+        },
+        {
+          "handle": "900",
+          "layer": "CANALIZACION DESMONTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2865.652672867016,
+            2735.894872752635,
+            2865.7362707716547,
+            2737.0706283857053
+          ]
+        },
+        {
+          "handle": "901",
+          "layer": "DUCTERIA EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2766.3271509932256,
+            2532.810540951721,
+            2877.775046362718,
+            2752.014505262827
+          ]
+        }
+      ]
+    },
+    {
+      "file": "064.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TEL 6 Aprobado por interventoria/TEL-6 PLANO DE OBRA CIVIL - AS-BUILT - Revisado.dwg",
+      "extractedCurves": 68,
+      "loaded": 68,
+      "excluded": []
+    },
+    {
+      "file": "065.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/ANEXO 1.7 OT-00179999 TAR METRO INTERFERENCIA PILA 208-210.dwg",
+      "extractedCurves": 0,
+      "loaded": 0,
+      "excluded": []
+    },
+    {
+      "file": "066.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 298.dwg",
+      "extractedCurves": 94,
+      "loaded": 94,
+      "excluded": []
+    },
+    {
+      "file": "067.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL OBRA CIVIL PILA 326.dwg",
+      "extractedCurves": 12,
+      "loaded": 12,
+      "excluded": []
+    },
+    {
+      "file": "068.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 298.dwg",
+      "extractedCurves": 122,
+      "loaded": 122,
+      "excluded": []
+    },
+    {
+      "file": "069.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/PLANO FINAL_OBRA CIVIL PILA 326.dwg",
+      "extractedCurves": 14,
+      "loaded": 14,
+      "excluded": []
+    },
+    {
+      "file": "070.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104.dwg",
+      "extractedCurves": 119,
+      "loaded": 119,
+      "excluded": []
+    },
+    {
+      "file": "071.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 104_.dwg",
+      "extractedCurves": 34,
+      "loaded": 0,
+      "excluded": [
+        {
+          "handle": "75695",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            3.0095256287186842,
+            -272.4663073857268,
+            4.32667576142665,
+            -271.1491572530188
+          ]
+        },
+        {
+          "handle": "75696",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            4.522944659267758,
+            -271.7492496718326,
+            5.840094791975723,
+            -270.43209953912464
+          ]
+        },
+        {
+          "handle": "75697",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            4.815049330488307,
+            -273.0775047990694,
+            8.983055607785445,
+            -271.1638512157126
+          ]
+        },
+        {
+          "handle": "75698",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            2.718102793032358,
+            -273.1410135199223,
+            6.054830159140295,
+            -271.8519822056908
+          ]
+        },
+        {
+          "handle": "75695",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            19.694196241399084,
+            -270.9169617101033,
+            21.008864055685024,
+            -269.60229389581735
+          ]
+        },
+        {
+          "handle": "75696",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            20.353031595784927,
+            -272.45661910799885,
+            21.667699410070867,
+            -271.1419512937129
+          ]
+        },
+        {
+          "handle": "75697",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            21.661052588014087,
+            -274.2625345731914,
+            23.90681719583634,
+            -270.2580801744135
+          ]
+        },
+        {
+          "handle": "75698",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            19.776585078572737,
+            -271.8074050959899,
+            22.168896660357944,
+            -268.9711057518948
+          ]
+        },
+        {
+          "handle": "75695",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            39.58860646893473,
+            -260.1102641641045,
+            40.880583242325855,
+            -258.8182873907133
+          ]
+        },
+        {
+          "handle": "75696",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            40.449350071119966,
+            -261.54683277659063,
+            41.74132684451109,
+            -260.2548560031995
+          ]
+        },
+        {
+          "handle": "75697",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            41.56594552470591,
+            -262.95033206797063,
+            44.29793586259183,
+            -259.2040733749816
+          ]
+        },
+        {
+          "handle": "75698",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            39.55903931948001,
+            -260.75241966743533,
+            42.24435128507025,
+            -258.11253215756074
+          ]
+        },
+        {
+          "handle": "75695",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            123.79816585593912,
+            -218.72714232767402,
+            125.10399906911982,
+            -217.4213091144933
+          ]
+        },
+        {
+          "handle": "75696",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            122.42019778983433,
+            -217.7754002744481,
+            123.72603100301504,
+            -216.4695670612674
+          ]
+        },
+        {
+          "handle": "75697",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            121.2347809256209,
+            -216.74104985035785,
+            124.83330977199222,
+            -213.794186816646
+          ]
+        },
+        {
+          "handle": "75698",
+          "layer": "DUCTERIA NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            123.29545037836112,
+            -218.7935296153496,
+            125.82431680398693,
+            -215.98545812435862
+          ]
+        },
+        {
+          "handle": "6ADC2",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            65.4346596612886,
+            -233.43830001234892,
+            66.74265439868032,
+            -232.13030527496448
+          ]
+        },
+        {
+          "handle": "6ADC3",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            64.55597400543047,
+            -232.01263509895216,
+            65.86396874280763,
+            -230.70464036156773
+          ]
+        },
+        {
+          "handle": "6ADC4",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            66.63856078538811,
+            -234.66376835481788,
+            69.36424085567705,
+            -231.2199157136929
+          ]
+        },
+        {
+          "handle": "6ADC5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            65.8709265164216,
+            -233.70593193855893,
+            67.46185212208366,
+            -230.407113334717
+          ]
+        },
+        {
+          "handle": "6ADC6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            63.89184694165306,
+            -234.32101412799966,
+            65.19984167903021,
+            -233.0130193906225
+          ]
+        },
+        {
+          "handle": "6ADC7",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            63.01316128579492,
+            -232.89534921458107,
+            64.32115602318663,
+            -231.58735447720392
+          ]
+        },
+        {
+          "handle": "6ADC2",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -20.87995227186184,
+            -281.2855809850662,
+            -19.567828499595635,
+            -279.97345721280726
+          ]
+        },
+        {
+          "handle": "6ADC3",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -20.16902858746471,
+            -282.80189112554945,
+            -18.856904815213056,
+            -281.4897673532905
+          ]
+        },
+        {
+          "handle": "6ADC4",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -20.00076812620682,
+            -280.83520376986417,
+            -18.30982830398716,
+            -276.85963087567507
+          ]
+        },
+        {
+          "handle": "6ADC5",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -20.825217936726403,
+            -282.1144620440464,
+            -18.354831789285527,
+            -279.3228136946127
+          ]
+        },
+        {
+          "handle": "6ADC6",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -22.463835091650253,
+            -282.0922844690358,
+            -21.1517113193986,
+            -280.7801606967769
+          ]
+        },
+        {
+          "handle": "6ADC7",
+          "layer": "DUCTO EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -21.75291140723857,
+            -283.6085946095045,
+            -20.44078763498692,
+            -282.2964708372456
+          ]
+        },
+        {
+          "handle": "7581C",
+          "layer": "CANALIZACION NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            114.03237378814697,
+            -240.42395664256514,
+            128.3343290322235,
+            -206.23535528427743
+          ]
+        },
+        {
+          "handle": "7581D",
+          "layer": "CANALIZACION NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            26.119504266525382,
+            -273.0969178302855,
+            113.40807160681129,
+            -241.19814790974044
+          ]
+        },
+        {
+          "handle": "7581E",
+          "layer": "CANALIZACION NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            14.318973305192003,
+            -279.5854025376268,
+            24.50770952021844,
+            -274.0521825791369
+          ]
+        },
+        {
+          "handle": "7581F",
+          "layer": "CANALIZACION NUEVA",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            6.966338578467003,
+            -279.4542875967471,
+            13.00704738024615,
+            -266.90839578702787
+          ]
+        },
+        {
+          "handle": "7583B",
+          "layer": "CANALIZACION EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            7.589813044584389,
+            -266.04085415367376,
+            128.34460523149664,
+            -205.32249104366736
+          ]
+        },
+        {
+          "handle": "7583C",
+          "layer": "CANALIZACION EXISTENTE",
+          "reason": "Coordenadas locales, perfil o detalle fuera del dominio cartografico",
+          "bounds": [
+            -68.6940270304899,
+            -295.90795926269254,
+            5.861104197720806,
+            -266.7316222243047
+          ]
+        }
+      ]
+    },
+    {
+      "file": "072.dwg",
+      "source": "11_Planos-TAR/TELEFONICA/TAR Metro_interferencia pila 208-211.dwg",
+      "extractedCurves": 84,
+      "loaded": 84,
+      "excluded": []
+    },
+    {
+      "file": "073.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-01/As Built Gn-01/PFMETROGN01.dwg",
+      "extractedCurves": 10,
+      "loaded": 10,
+      "excluded": []
+    },
+    {
+      "file": "074.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-03/As Built Gn-03/PF GN03.dwg",
+      "extractedCurves": 14,
+      "loaded": 14,
+      "excluded": []
+    },
+    {
+      "file": "075.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PF GN04_TOR.dwg",
+      "extractedCurves": 0,
+      "loaded": 0,
+      "excluded": []
+    },
+    {
+      "file": "076.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PFGN04.dwg",
+      "extractedCurves": 3,
+      "loaded": 3,
+      "excluded": []
+    },
+    {
+      "file": "077.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-04/As Built Gn-04 Firmados/PFGN04_VALVULA.dwg",
+      "extractedCurves": 2,
+      "loaded": 2,
+      "excluded": []
+    },
+    {
+      "file": "078.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-04/PF GN04_TOR.dwg",
+      "extractedCurves": 0,
+      "loaded": 0,
+      "excluded": []
+    },
+    {
+      "file": "079.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-04/PFGN04.dwg",
+      "extractedCurves": 3,
+      "loaded": 3,
+      "excluded": []
+    },
+    {
+      "file": "080.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-04/PFGN04_VALVULA.dwg",
+      "extractedCurves": 2,
+      "loaded": 2,
+      "excluded": []
+    },
+    {
+      "file": "081.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 1/PFGN05-PHD1.dwg",
+      "extractedCurves": 8,
+      "loaded": 8,
+      "excluded": []
+    },
+    {
+      "file": "082.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 2/PFGN05-PHD2.dwg",
+      "extractedCurves": 1,
+      "loaded": 1,
+      "excluded": []
+    },
+    {
+      "file": "083.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-05/As Built GN-05/PHD 3Y4/PFGN05.dwg",
+      "extractedCurves": 7,
+      "loaded": 7,
+      "excluded": []
+    },
+    {
+      "file": "084.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-06/As Bulit Gn-06/PFGN06.dwg",
+      "extractedCurves": 7,
+      "loaded": 7,
+      "excluded": []
+    },
+    {
+      "file": "085.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-08/As Built Gn-08/PFGN08.dwg",
+      "extractedCurves": 5,
+      "loaded": 5,
+      "excluded": []
+    },
+    {
+      "file": "086.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-09/As Built Gn-09/PF GN09.dwg",
+      "extractedCurves": 11,
+      "loaded": 11,
+      "excluded": []
+    },
+    {
+      "file": "087.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD1/PFGN10.dwg",
+      "extractedCurves": 4,
+      "loaded": 4,
+      "excluded": []
+    },
+    {
+      "file": "088.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD2/PFGN10-1.dwg",
+      "extractedCurves": 2,
+      "loaded": 2,
+      "excluded": []
+    },
+    {
+      "file": "089.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/PHD3/PFGN10-2.dwg",
+      "extractedCurves": 4,
+      "loaded": 4,
+      "excluded": []
+    },
+    {
+      "file": "090.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-10/As Built Gn-10/taponamiento/PFTAPONGN10.dwg",
+      "extractedCurves": 1,
+      "loaded": 1,
+      "excluded": []
+    },
+    {
+      "file": "091.dwg",
+      "source": "11_Planos-TAR/VANTI/GN-11/As Built Gn-11/PFGN11.dwg",
+      "extractedCurves": 1,
+      "loaded": 1,
+      "excluded": []
+    }
+  ],
+  "byOperator": {
+    "EAAB": 2571,
+    "ETB": 4015,
+    "ENEL": 310,
+    "TELEFONICA": 881,
+    "VANTI": 85
   }
 }
